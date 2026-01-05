@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+
+# Environments
+.env
+.venv/
+env/
+venv/
+ENV/
+*.env
+
+# Streamlit generated files
+.streamlit/
+
+# Risk register (contains sensitive info)
+privacy_risk_automation/risk_register.json
+
+# IDE/editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
+
+# OS files
+Thumbs.db
+
+# Output folders (optional)
+outputs/
